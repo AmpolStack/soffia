@@ -1,7 +1,7 @@
 {
   "name": "soffia",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "type": "module",
   "description": "Local-first Markdown study workspace with a reader, quizzes, flashcards, and optional private cloud sync.",
   "license": "MIT",

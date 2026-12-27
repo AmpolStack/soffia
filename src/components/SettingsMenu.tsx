@@ -182,7 +182,11 @@ export function SettingsMenu() {
               <SoffiaMark size={13} />
               <span>soffia</span>
             </span>
-            <span>{isCloudMode ? 'v0.1 · nube privada' : 'v0.1 · local y privado'}</span>
+            <span>
+              {isCloudMode
+                ? `v${__APP_VERSION__} · nube privada`
+                : `v${__APP_VERSION__} · local y privado`}
+            </span>
           </div>
         </div>
       ) : null}
